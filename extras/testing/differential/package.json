@@ -1,0 +1,11 @@
+{
+  "name": "starfuzz-differential-tests",
+  "version": "1.0.0",
+  "description": "Differential tests for starfuzz checking outputs against Node and Python",
+  "main": "diff_test_runner.mjs",
+  "type": "module",
+  "dependencies": {
+    "natural": "^8.0.1",
+    "fast-levenshtein": "^3.0.0"
+  }
+}

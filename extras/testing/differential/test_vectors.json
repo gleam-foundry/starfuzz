@@ -1,0 +1,10 @@
+[
+  {"a": "caf\u00e9", "b": "cafe\u0301"},
+  {"a": "The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog.", "b": "The quick brown fox jumped over the lazy dog. The quick brown fox jumped over the lazy dog. The quick brown fox jumped over the lazy dog. The quick brown fox jumped over the lazy dog. The quick brown fox jumped over the lazy dog. The quick brown fox jumped over the lazy dog. The quick brown fox jumped over the lazy dog. The quick brown fox jumped over the lazy dog. The quick brown fox jumped over the lazy dog. The quick brown fox jumped over the lazy dog."},
+  {"a": "ABCDEF", "b": "BADCFE"},
+  {"a": "A_B_C_D", "b": "B_A_D_C"},
+  {"a": "Hello \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\u200d\ud83d\udc66 World! caf\u00e9", "b": "hello \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc66 world cafe"},
+  {"a": "Ashcraft", "b": "Ashcroft"},
+  {"a": "Pfister", "b": "Phister"},
+  {"a": "Tymczak", "b": "Tymchak"}
+]

@@ -1,0 +1,10 @@
+# Gleam build artifacts
+build/
+
+# Development memory directory
+.development/
+
+# Differential testing local environments
+extras/testing/differential/node_modules/
+extras/testing/differential/venv/
+extras/testing/differential/python_results.json
